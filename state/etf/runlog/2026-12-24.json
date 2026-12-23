@@ -1,0 +1,9 @@
+{
+  "domain": "etf",
+  "run_date": "2026-12-24",
+  "trigger": "publish",
+  "stages": {
+    "forward_etf": 3
+  },
+  "updated_at": "2026-12-24T00:30:18+08:00"
+}
